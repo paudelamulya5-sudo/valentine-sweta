@@ -1,0 +1,145 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Happy Valentine's Day Sweta ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', cursive;
+      background: linear-gradient(to bottom right, #ff9a9e, #fad0c4);
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+    }
+
+    .card {
+      background: white;
+      padding: 40px;
+      border-radius: 20px;
+      text-align: center;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+      max-width: 420px;
+      animation: float 3s ease-in-out infinite;
+      position: relative;
+    }
+
+    h1 {
+      color: #ff4b5c;
+      font-size: 2.2rem;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 1.2rem;
+      color: #555;
+    }
+
+    .heart {
+      font-size: 40px;
+      animation: beat 1s infinite;
+      margin: 15px 0;
+    }
+
+    .buttons {
+      margin-top: 25px;
+      position: relative;
+      height: 60px;
+    }
+
+    button {
+      padding: 12px 25px;
+      border: none;
+      border-radius: 30px;
+      background: #ff4b5c;
+      color: white;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: 0.3s;
+      margin: 5px;
+    }
+
+    button:hover {
+      transform: scale(1.1);
+    }
+
+    #noBtn {
+      position: absolute;
+      left: 60%;
+    }
+
+    #yesBtn:hover {
+      background: #e84352;
+    }
+
+    .message {
+      margin-top: 20px;
+      font-size: 1.4rem;
+      color: #ff4b5c;
+      font-weight: bold;
+      display: none;
+      animation: pop 0.6s ease;
+    }
+
+    .footer {
+      margin-top: 25px;
+      font-size: 1rem;
+      color: #999;
+    }
+
+    @keyframes beat {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+    }
+
+    @keyframes float {
+      0%,100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+
+    @keyframes pop {
+      0% { transform: scale(0.5); opacity: 0; }
+      100% { transform: scale(1); opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h1>Happy Valentine's Day Sweta 💘</h1>
+    <div class="heart">❤️</div>
+    <p>Sweta, will you be my Valentine? 💕</p>
+
+    <div class="buttons">
+      <button id="yesBtn" onclick="sayYes()">Yes 💖</button>
+      <button id="noBtn" onmouseover="moveNo()">No 😜</button>
+    </div>
+
+    <div id="loveMessage" class="message">
+      Yayyy! I love you so much Sweta 💞💍
+    </div>
+
+    <div class="footer">
+      Made with love by Amulya 💖
+    </div>
+  </div>
+
+  <script>
+    function sayYes() {
+      document.getElementById("loveMessage").style.display = "block";
+    }
+
+    function moveNo() {
+      const noBtn = document.getElementById("noBtn");
+      const x = Math.random() * 200 - 100;
+      const y = Math.random() * 100 - 50;
+      noBtn.style.transform = `translate(${x}px, ${y}px)`;
+    }
+  </script>
+
+</body>
+</html>
